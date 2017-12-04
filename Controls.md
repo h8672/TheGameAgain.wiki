@@ -59,6 +59,7 @@ Double check D-Pad and triggers when creating setup.
 | Action 4    | Y              | 4                ||
 
 **NOTE** I'm pleased of this setup, spent few hours on this setup... clock is closing 4 AM...
+**Note** Mouse wheel switches action set, maybe make it a sensitivity value.
 **TODO** Add controller image where you access it to do something
 **TODO** Add keyboard and mouse image where you access it to do something?
 
