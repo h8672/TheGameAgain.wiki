@@ -30,7 +30,9 @@ Double check D-Pad and triggers when creating setup.
 | Button Y 	| B 3     | B 19   | B 3         |
 
 **Note** 1: A means axis, B means button.
+
 **Note** 2: Linux D-Pad on wired uses axis and on wireless uses buttons.
+
 **Note** 3: Triggers need comprehensive testing.
 	Normally LT goes -1 to 0, RT goes 0 to 1.
 	No mention about linux in Unity documentation.
@@ -59,10 +61,13 @@ Double check D-Pad and triggers when creating setup.
 | Action 4    | Y              | 4                ||
 
 **NOTE** I'm pleased of this setup, spent few hours on this setup... clock is closing 4 AM...
+
 **Note** Mouse wheel switches action set, maybe make it a sensitivity value.
+
 **TODO** Add controller image where you access it to do something
+
 **TODO** Add keyboard and mouse image where you access it to do something?
 
 
-[1][http://wiki.unity3d.com/index.php?title=Xbox360Controller]
+[1]: http://wiki.unity3d.com/index.php?title=Xbox360Controller
 
