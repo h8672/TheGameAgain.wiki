@@ -2,29 +2,66 @@
 
 Here are the default controls for the game.
 
-## 1 Controller
+## Controller
 
-### 1.1 Movement keys
+As the project uses controller and the unity supports it through xbox360 controller, the inputs need to be checked though as they change based on OS according to [Unity wiki][1].
 
-| Explanation | key |
-|:---:|:---:|
-| Movement | LS |
-| Camera | RS |
-| Jump | LS press |
-| Gestures | ? |
+Double check D-Pad and triggers when creating setup.
 
-## 2 Keyboard and mouse
+| Input         | Windows | Mac OS | Linux dist  |
+|:-------------:|:-------:|:------:|:-----------:|
+| Select	| B 6     | B 10   | B 6         |
+| Start		| B 7     | B 9    | B 7         |
+| LS x-axis 	| x axis  | x axis | x axis      |
+| LS Y-axis 	| y axis  | y axis | y axis      |
+| LS press 	| B 8     | B 11   | B 9         |
+| RS x-axis 	| A 4     | A 3    | A 4         |
+| RS Y-axis 	| A 5     | A 4    | A 5         |
+| RS press 	| B 9     | B 12   | B 10        |
+| LT 		| A 3 9   | A 5    | A 3         |
+| RT 		| A 3 10  | A 6    | A 6         |
+| LB 		| B 4     | B 13   | B 4         |
+| RB 		| B 5     | B 14   | B 5         |
+| D-Pad x-axis 	| A 6     | B 7-8  | A 7 B 11-12 |
+| D-Pad y-axis 	| A 7     | B 5-6  | A 8 B 13-14 |
+| Button A 	| B 0     | B 16   | B 0         |
+| Button B 	| B 1     | B 17   | B 1         |
+| Button X 	| B 2     | B 18   | B 2         |
+| Button Y 	| B 3     | B 19   | B 3         |
 
-### 2.1 Movement keys
+**Note** 1: A means axis, B means button.
+**Note** 2: Linux D-Pad on wired uses axis and on wireless uses buttons.
+**Note** 3: Triggers need comprehensive testing.
+	Normally LT goes -1 to 0, RT goes 0 to 1.
+	No mention about linux in Unity documentation.
+	Mac trigger starts 0 initially and supports -1 to 1 values, there's weird mention about it.
+	Windows has triggers axis with -1 to 1 values.
+	Windows has invidual trigger axis for LT and RT with 0 to 1 values.
 
-| Explanation | key |
-|:---:|:---:|
-| Forward | W |
-| Backward | S |
-| Strafe left | A |
-| Strafe right | D |
-| Turn left | Q |
-| Turn right | E |
-| Jump | Spacebar |
-| Gestures | ? |
+## Keys
+
+| Explanation | Controller key | Keyboard & Mouse | Note |
+|:-----------:|:-------------- |:---------------- |:---- |
+| Movement    | LS axis        | WASD             | Player and menu position transform |
+| Camera      | RS axis RT     | QE MB2           | Normally turn and on aim more control |
+| Jump        | LS press       | Spacebar         ||
+| Camera lock | RS press       | Tab              | Toggle, forces camera forward |
+| Actions     | D-Pad          | MB3 wheel        | Switch action types |
+| Sneak       | LT             | Shift            | Hold |
+| Crouch      | LB             | Ctrl             | Toggle |
+| Camera zoom | RT             | MB2              | Hold |
+| Use Equip   | RB             | MB1              ||
+| Menu        | Select         | Esc              ||
+| Use         | Start          | F                ||
+| Action 1    | A              | 1                ||
+| Action 2    | B              | 2                ||
+| Action 3    | X              | 3                ||
+| Action 4    | Y              | 4                ||
+
+**NOTE** I'm pleased of this setup, spent few hours on this setup... clock is closing 4 AM...
+**TODO** Add controller image where you access it to do something
+**TODO** Add keyboard and mouse image where you access it to do something?
+
+
+[1][http://wiki.unity3d.com/index.php?title=Xbox360Controller]
 
