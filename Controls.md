@@ -45,10 +45,10 @@ Double check D-Pad and triggers when creating setup.
 | Explanation | Controller key | Keyboard & Mouse | Note |
 |:-----------:|:-------------- |:---------------- |:---- |
 | Movement    | LS axis        | WASD             | Player and menu position transform |
-| Camera      | RS axis RT     | QE MB2           | Normally turn and on aim more control |
+| Camera      | RS axis RT     | QE MB2           | Normally turn and while zoom gain more camera control |
 | Jump        | LS press       | Spacebar         ||
 | Camera lock | RS press       | Tab              | Toggle, forces camera forward |
-| Actions     | D-Pad          | MB3 wheel        | Switch action types |
+| Actions     | D-Pad          | MB3 wheel        | Switch action sets |
 | Sneak       | LT             | Shift            | Hold |
 | Crouch      | LB             | Ctrl             | Toggle |
 | Camera zoom | RT             | MB2              | Hold |
@@ -60,9 +60,11 @@ Double check D-Pad and triggers when creating setup.
 | Action 3    | X              | 3                ||
 | Action 4    | Y              | 4                ||
 
-**NOTE** I'm pleased of this setup, spent few hours on this setup... clock is closing 4 AM...
+**NOTE** 1: I'm pleased of this setup, spent few hours on this setup... clock is closing 4 AM...
 
-**Note** Mouse wheel switches action set, maybe make it a sensitivity value.
+**Note** 2: Mouse wheel switches action set, maybe make it a sensitivity value.
+
+**Note** 3: This setup might not work with all controllers.
 
 **TODO** Add controller image where you access it to do something
 
