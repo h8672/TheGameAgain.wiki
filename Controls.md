@@ -72,9 +72,12 @@ Double check D-Pad and triggers when creating setup.
 
 **TODO** Add keyboard and mouse image where you access it to do something?
 
+## Button images
+
+Found free button images for various controllers [here][2] and below is the gif where you can check them out. It cycles it through little too fast though...
+
 ![Free button images per layout in gif by creator!][gif]
 
-[Get free button images here][2]
 
 [1]: http://wiki.unity3d.com/index.php?title=Xbox360Controller
 [2]: https://opengameart.org/content/free-keyboard-and-controllers-prompts-pack
