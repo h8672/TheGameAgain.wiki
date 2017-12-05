@@ -2,7 +2,7 @@
 
 Here are the default controls for the game.
 
-## Controller
+## Controller setup for Unity
 
 As the project uses controller and the unity supports it through xbox360 controller, the inputs need to be checked though as they change based on OS according to [Unity wiki][1].
 
@@ -40,25 +40,27 @@ Double check D-Pad and triggers when creating setup.
 	Windows has triggers axis with -1 to 1 values.
 	Windows has invidual trigger axis for LT and RT with 0 to 1 values.
 
-## Keys
+## Game keys
 
 | Explanation | Controller key | Keyboard & Mouse | Note |
 |:-----------:|:-------------- |:---------------- |:---- |
 | Movement    | LS axis        | WASD             | Player and menu position transform |
 | Camera      | RS axis RT     | QE MB2           | Normally turn and while zoom gain more camera control |
-| Jump        | LS press       | Spacebar         ||
+| Crawl       | LS press       | Spacebar         | Toggle |
 | Camera lock | RS press       | Tab              | Toggle, forces camera forward |
-| Actions     | D-Pad          | MB3 wheel        | Switch action sets |
-| Sneak       | LT             | Shift            | Hold |
-| Crouch      | LB             | Ctrl             | Toggle |
+| Actions     | D-Pad          | MB3 wheel+press  | Switch action sets??? Consumable items??? -> Inventory |
+| Run / Sneak | LT (+LB)       | Shift            | Hold, sneaks if crouching, Changes with equip |
+| Crouch      | LB             | Ctrl             | Toggle, Changes with equip |
 | Camera zoom | RT             | MB2              | Hold |
-| Use Equip   | RB             | MB1              ||
+| Use Equip   | RB             | MB1              | Unequipped: Punch |
 | Menu        | Select         | Esc              ||
-| Use         | Start          | F                ||
-| Action 1    | A              | 1                ||
-| Action 2    | B              | 2                ||
-| Action 3    | X              | 3                ||
-| Action 4    | Y              | 4                ||
+| Dynamic Use | Start (+Hold)  | F, T, G          | Use (F), Pick (F), Drop (T) or Give (G) |
+| Action 1    | A              | 1                | Unequipped: Jump |
+| Action 2    | B              | 2                | Unequipped: Roll |
+| Action 3    | X              | 3                | Unequipped: Parry / Block / Disarm |
+| Action 4    | Y              | 4                | Unequipped: Action (Drink, Equip, Throw, Gesture etc...) |
+
+**NOTE** 0: Default menu actions 1-4 (Accept, Cancel, Dunno, Dunno).
 
 **NOTE** 1: I'm pleased of this setup, spent few hours on this setup... clock is closing 4 AM...
 
@@ -66,10 +68,16 @@ Double check D-Pad and triggers when creating setup.
 
 **Note** 3: This setup might not work with all controllers.
 
-**TODO** Add controller image where you access it to do something
+**TODO** Add controller image where you access it to do something. Or use button images [here][2]
 
 **TODO** Add keyboard and mouse image where you access it to do something?
 
+![Free button images per layout in gif by creator!][gif]
+
+[Get free button images here][2]
 
 [1]: http://wiki.unity3d.com/index.php?title=Xbox360Controller
+[2]: https://opengameart.org/content/free-keyboard-and-controllers-prompts-pack
+
+[gif]: http://puu.sh/rWQug/8499064aa8.gif
 
