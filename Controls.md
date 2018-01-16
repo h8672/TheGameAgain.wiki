@@ -68,6 +68,8 @@ Double check D-Pad and triggers when creating setup.
 
 **Note** 3: This setup might not work with all controllers.
 
+**Note** 4: Unity documentation points that you can use projects Input Manager to set keys for different joysticks using ```Input.GetKey("joystick x button y")``` method which will enable people to make their own custom input managers with multiple joysticks (up to 16). There's no straight mention about axis. [source][3]
+
 **TODO** Add controller image where you access it to do something. Or use button images [here][2]
 
 **TODO** Add keyboard and mouse image where you access it to do something?
@@ -81,6 +83,7 @@ Found free button images for various controllers [here][2] and below is the gif 
 
 [1]: http://wiki.unity3d.com/index.php?title=Xbox360Controller
 [2]: https://opengameart.org/content/free-keyboard-and-controllers-prompts-pack
+[3]: https://docs.unity3d.com/Manual/ConventionalGameInput.html
 
 [gif]: http://puu.sh/rWQug/8499064aa8.gif
 
