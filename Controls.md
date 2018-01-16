@@ -2,6 +2,8 @@
 
 Here are the default controls for the game.
 
+**Note** 1: If you are looking for complete control manager, check out [Rewired][4] which is purchable in Unity asset store.
+
 ## Controller setup for Unity
 
 As the project uses controller and the unity supports it through xbox360 controller, the inputs need to be checked though as they change based on OS according to [Unity wiki][1].
@@ -84,6 +86,7 @@ Found free button images for various controllers [here][2] and below is the gif 
 [1]: http://wiki.unity3d.com/index.php?title=Xbox360Controller
 [2]: https://opengameart.org/content/free-keyboard-and-controllers-prompts-pack
 [3]: https://docs.unity3d.com/Manual/ConventionalGameInput.html
+[4]: https://forum.unity.com/threads/rewired-advanced-input-for-unity.270693/
 
 [gif]: http://puu.sh/rWQug/8499064aa8.gif
 
