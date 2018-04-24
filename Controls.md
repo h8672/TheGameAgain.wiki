@@ -72,6 +72,9 @@ Double check D-Pad and triggers when creating setup.
 
 **Note** 4: Unity documentation points that you can use projects Input Manager to set keys for different joysticks using ```Input.GetKey("joystick x button y")``` method which will enable people to make their own custom input managers with multiple joysticks (up to 16). There's no straight mention about axis. [source][3]
 
+**Note** 5: (Windows) Right Triggers in windows using axes 9 and 10 mix up if you are making local multiplayer game. Fix for it is to use **axis 3** and check if it goes up(right trigger) or down(left trigger).
+**Note** 6: (Windows) Using both triggers at the same time when using axis 3 will return 0 to both of them.
+
 **TODO** Add controller image where you access it to do something. Or use button images [here][2]
 
 **TODO** Add keyboard and mouse image where you access it to do something?
